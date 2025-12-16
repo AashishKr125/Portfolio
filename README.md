@@ -19,10 +19,7 @@ You can view the portfolio here:
 - **Hosting:** GitHub Pages  
 - **Version Control:** Git & GitHub  
 
-## 📸 Preview
-![Portfolio Screenshot](https://aashishkr125.github.io/Portfolio/assets/preview.png)  
-*(Replace with an actual screenshot path if available)*
 
-## 📂 Repository Structure
+
 
 
